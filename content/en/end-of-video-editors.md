@@ -9,7 +9,13 @@ You no longer need video editing software to make a video.
 
 I used Premiere for ten years, and After Effects from the same Adobe family a lot too. Avid Media Composer, DaVinci Resolve, Cinema 4D — many editors have passed through my hands. Lately I can't shake the feeling that they are going to die.
 
-There are four reasons. They are expensive, hard to learn, and do not connect well with AI. And there is one more, the most important: **you don't need them.**
+Step by step, the reasons are:
+
+1. They are expensive
+2. They are hard to get into
+3. They are poorly optimized for AI
+
+And the most important one, number 0: **"You don't need them."**
 
 ## 0. You don't need them
 
@@ -27,7 +33,7 @@ You might ask whether I just set it up wrong. But when there is a tool that need
 |---|---|
 | Adobe Creative Cloud All Apps | KRW 78,100 (first year for new users KRW 58,200) |
 | Premiere single app | KRW 30,800 |
-| Figma Professional full seat | USD 16 (annual), USD 20 monthly |
+| Figma Professional collab seat | USD 3 (annual, about KRW 4,400) |
 
 ![Bar chart comparing Adobe All Apps, Premiere single app, Figma Professional and a fair price of KRW 5,000](/images/20261202-end-of-video-editors/01-요금비교.webp)
 
@@ -53,7 +59,7 @@ Had they opened that channel early, the barrier would have dropped. It came late
 
 Figma has an advantage that can't be replaced: moving between devices is effortless. Files live in its own cloud, so you can pick up where you left off on anything. AI tools also run across several machines, and that is where this compatibility shines.
 
-And it is cheap. **For less than a third of Adobe All Apps, it is more than enough.**
+And it is cheap. **I use a collab seat for USD 3 a month, and that is plenty.**
 
 ---
 

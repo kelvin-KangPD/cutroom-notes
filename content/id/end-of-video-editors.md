@@ -9,7 +9,13 @@ Sekarang video bisa dibuat tanpa software edit video.
 
 Saya memakai Premiere selama sepuluh tahun, dan After Effects dari Adobe juga sering. Avid Media Composer, DaVinci Resolve, Cinema 4D — banyak editor yang pernah saya pakai. Belakangan saya tidak bisa lepas dari pikiran bahwa semuanya akan tumbang.
 
-Alasannya ada empat. Mahal, sulit dipelajari, dan tidak menyatu dengan AI. Lalu ada satu lagi yang paling penting: **kita tidak membutuhkannya.**
+Alasannya, bertahap:
+
+1. Mahal
+2. Sulit untuk mulai
+3. Kurang dioptimalkan untuk AI
+
+Dan yang paling penting, nomor 0: **"Tidak dibutuhkan."**
 
 ## 0. Tidak dibutuhkan
 
@@ -27,7 +33,7 @@ Mungkin ada yang bertanya, apakah pengaturannya salah? Tapi kalau ada alat yang 
 |---|---|
 | Adobe Creative Cloud Semua Aplikasi | KRW 78.100 (tahun pertama pengguna baru KRW 58.200) |
 | Premiere satu aplikasi | KRW 30.800 |
-| Figma Professional full seat | USD 16 (tahunan), USD 20 bulanan |
+| Figma Professional collab seat | USD 3 (tahunan, sekitar KRW 4.400) |
 
 ![Grafik batang yang membandingkan Adobe Semua Aplikasi, Premiere, Figma Professional, dan harga wajar KRW 5.000](/images/20261202-end-of-video-editors/01-요금비교.webp)
 
@@ -53,7 +59,7 @@ Kalau jalur itu dibuka lebih awal, rintangannya akan turun. Sayangnya terlambat.
 
 Figma punya keunggulan yang sulit digantikan: berpindah antar perangkat sangat mudah. File tersimpan di cloud-nya sendiri, jadi bisa dilanjutkan dari perangkat apa pun. Alat AI juga dijalankan di beberapa mesin, dan di situlah kecocokan ini terasa.
 
-Dan murah. **Dengan kurang dari sepertiga harga Adobe Semua Aplikasi, sudah lebih dari cukup.**
+Dan murah. **Saya memakai collab seat seharga USD 3 per bulan, dan itu sudah cukup.**
 
 ---
 
