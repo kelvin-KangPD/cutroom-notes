@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>شعرت بنقص القدرة الحاسوبية بنفسي: كسرت عنق زجاجة المراجعة، فوصلت إلى طابور ريندر على GPU مدته 17 ساعة · Cutroom Notes</title>
+<meta name="description" content="بمجرد أن كسر استدلال الذكاء الاصطناعي عنق زجاجة الحكم البشري، أصبحت بطاقة الرسوميات عنق الزجاجة الجديد.">
+<meta property="og:title" content="شعرت بنقص القدرة الحاسوبية بنفسي: كسرت عنق زجاجة المراجعة، فوصلت إلى طابور ريندر على GPU مدته 17 ساعة · Cutroom Notes">
+<meta property="og:description" content="بمجرد أن كسر استدلال الذكاء الاصطناعي عنق زجاجة الحكم البشري، أصبحت بطاقة الرسوميات عنق الزجاجة الجديد.">
+<meta property="og:site_name" content="Cutroom Notes">
+<link rel="alternate" hreflang="en" href="https://cutroom-notes.pages.dev/en/posts/gpu-bottleneck/">
+<link rel="alternate" hreflang="id" href="https://cutroom-notes.pages.dev/id/posts/gpu-bottleneck/">
+<link rel="alternate" hreflang="hi" href="https://cutroom-notes.pages.dev/hi/posts/gpu-bottleneck/">
+<link rel="alternate" hreflang="ar" href="https://cutroom-notes.pages.dev/ar/posts/gpu-bottleneck/">
+<link rel="alternate" hreflang="th" href="https://cutroom-notes.pages.dev/th/posts/gpu-bottleneck/">
+<meta property="og:image" content="https://cutroom-notes.pages.dev/images/20261207-gpu-bottleneck/01-병목이동.webp">
+<link rel="canonical" href="https://cutroom-notes.pages.dev/ar/posts/gpu-bottleneck/">
+<link rel="alternate" type="application/rss+xml" title="Cutroom Notes" href="/ar/feed.xml">
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23111111'/><rect x='7' y='9' width='18' height='14' rx='2' fill='none' stroke='%23ffffff' stroke-width='2.5'/><path d='M13 13v6l5-3z' fill='%23ffffff'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Sans+Devanagari:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Noto+Sans+Thai:wght@400;600;700&family=JetBrains+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="/ar/">Cutroom Notes</a>
+    <nav class="top"><a href="/ar/">الكل</a><a href="/ar/series/">سلسلة</a></nav>
+  </div>
+</header>
+<main class="wrap">
+<article class="post"><header><time datetime="2026-12-07">7 ديسمبر 2026</time><h1>شعرت بنقص القدرة الحاسوبية بنفسي: كسرت عنق زجاجة المراجعة، فوصلت إلى طابور ريندر على GPU مدته 17 ساعة</h1><p class="tr-line">اقرأ أيضًا بلغة أخرى: <a href="/en/posts/gpu-bottleneck/" lang="en">English</a> · <a href="/id/posts/gpu-bottleneck/" lang="id">Bahasa Indonesia</a> · <a href="/hi/posts/gpu-bottleneck/" lang="hi">हिन्दी</a> · <a href="/th/posts/gpu-bottleneck/" lang="th">ไทย</a></p></header><div class="prose"><p>بمجرد أن كسر استدلال الذكاء الاصطناعي عنق زجاجة الحكم البشري، أصبحت بطاقة الرسوميات عنق الزجاجة الجديد.</p>
+<p><img alt="عنق الزجاجة ينتقل من الحكم البشري إلى GPU، ثم إلى الكهرباء" src="/images/20261207-gpu-bottleneck/01-병목이동.webp" /></p>
+<h2>كان عنق الزجاجة دائمًا عينيّ</h2>
+<p>حتى الآن، كان أبطأ جزء في عملي على الفيديو هو الحكم البشري.</p>
+<p>حين يصنع الذكاء الاصطناعي فيديو، كنت أشغّل كل معاينة واحدة تلو الأخرى، وأبحث عن الأخطاء، وأطلب التصحيح، ثم أتحقق مجددًا. كان عليّ أن أرى بعينيّ هل انزاحت الترجمة، وهل القطع غريب، وهل خرج شيء من الشاشة. إنهاء حلقة واحدة كان يعني تكرار ذلك مرات عدة.</p>
+<p>في النهاية، كانت سرعة العمل تتحدد بمدى سرعتي في المشاهدة واتخاذ القرار.</p>
+<h2>lint وصفحة المراجعة على الهاتف كسرا ذلك</h2>
+<p>التغيير الأول كان فحص lint. الأخطاء التي كنت أبحث عنها بعيني صارت تُصفّى قبل الريندر، فانخفضت التصحيحات وقت المراجعة بسرعة. ومع تحسن استدلال النموذج، ازدادت الفيديوهات التي تخرج سليمة من المرة الأولى.</p>
+<p>التغيير الثاني كان طريقة المراجعة. في السابق، لرؤية فيديو واحد كان عليّ فتح محادثة العمل الخاصة به، ومراجعة النتيجة، وكتابة التصحيحات. ومع كثرة الفيديوهات، كان التنقل بين المحادثات وحده يستهلك يومًا كاملًا.</p>
+<p>لذلك اتصلت بحاسوبي المكتبي في البيت عبر Tailscale وبنيت صفحة مراجعة تُفتح مباشرة على هاتفي.</p>
+<p><img alt="صفحة المراجعة على الهاتف: 23 فيديو في الانتظار مع زرّي «اطلب تصحيحًا» و«ريندر»" src="/images/20261207-gpu-bottleneck/02-시사페이지.webp" /></p>
+<p>في ذلك اليوم كان 23 فيديو بانتظار المراجعة. إن بدا مشهد غريبًا، أكتب تعليقًا في مكانه وأرسل «اطلب تصحيحًا». وإن كان جيدًا، يبدأ الريندر بزر «ريندر» واحد.</p>
+<p><img alt="التمرير في صفحة المراجعة" src="/images/20261207-gpu-bottleneck/03-시사-넘기기.gif" /></p>
+<p>لا حاجة بعد الآن لفتح المحادثات ولا للجلوس إلى المكتب. أنهي المراجعة على الهاتف من الأريكة أو أثناء التنقل.</p>
+<p><img alt="مقارنة طريقة المراجعة قبل وبعد" src="/images/20261207-gpu-bottleneck/04-전후비교.webp" /></p>
+<p>إذا كان lint قد قلّل ما يحتاج إلى تصحيح، فصفحة المراجعة قلّلت وقت التحقق نفسه. معًا كسرا عنق الزجاجة من جهة الإنسان. والثمن: كل ضغطة على «ريندر» تضيف خانة أخرى إلى طابور الريندر.</p>
+<h2>ثم اختنق الـ GPU</h2>
+<p>حين تسارعت المراجعة، تراكمت الأعمال الجاهزة في طابور الريندر. عشرة، عشرون دفعة واحدة. وعندما شغّلت المتراكم كله معًا، كانت أكثر من عشر نسخ من Blender مفتوحة. سألت Claude في محادثة أخرى كم بقي من الوقت، فقدّر أن الأمر <strong>سيتجاوز 17 ساعة</strong>.</p>
+<p>في السابق كنت أنا البطيء والـ GPU عاطلًا. الآن الـ GPU هو البطيء وأنا من ينتظر.</p>
+<p>لذلك قررت أن أستعين ببطاقة رسوميات الحاسوب المحمول أيضًا. شغّلت خادم SSH على المحمول ووصلته عبر Tailscale ليتمكن الحاسوب المكتبي من التحكم به مباشرة. هذا مفهوم مختلف عن مشاركة الشاشة على طريقة TeamViewer. فـ Claude على الحاسوب المكتبي يسلّم مهمة كاملة إلى المحمول بالأوامر ويشغّلها هناك. أما تجهيز جهة المحمول فأنجزته من هاتفي، بتكليف جلسة Claude المتصلة بالمحمول (Remote Control).</p>
+<p><img alt="تكليف Claude على المحمول بإعداد SSH من الهاتف (اسم الحساب وعناوين IP مموهة)" src="/images/20261207-gpu-bottleneck/05-노트북SSH.webp" /></p>
+<p>لم يقلّص ذلك الساعات الـ 17. ما تغيّر هو <strong>الترتيب</strong>. بدل أكثر من عشر مهام Blender تعمل معًا، صارت اثنتان فقط تعملان في وقت واحد والباقي ينتظر في الطابور. المهام التي كانت مكدسة على GPU واحد يعرقل بعضها بعضًا صارت تمر بالتناوب.</p>
+<p>إضافة حاسوب آخر توسّع عنق الزجاجة ولا تزيله. الطابور يكبر أسرع من بطاقاتي.</p>
+<h2>نقص الـ GPU الذي في الأخبار وصل إلى مكتبي</h2>
+<p>ليس الأمر خاصًا بي. طوال عام 2026 كان «نقص الـ GPU» ضيفًا دائمًا على الأخبار.</p>
+<table>
+<thead>
+<tr>
+<th>الخبر</th>
+<th>التفاصيل</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>خفض إمدادات بطاقات الألعاب</td>
+<td>تقرير بأن Nvidia أبلغت الشركاء المصنّعين بانخفاض إمدادات بطاقات الألعاب بنسبة 20–30% من نوفمبر 2026 إلى يناير 2027، لتحويل الكميات إلى رقائق خوادم الذكاء الاصطناعي (Android Headlines؛ لم تؤكده Nvidia رسميًا)</td>
+</tr>
+<tr>
+<td>ارتفاع أسعار بطاقات الرسوميات</td>
+<td>تقرير بأن MSI وصفت 2026 بأنه «أصعب» عام وتخطط لرفع أسعار سلسلة RTX 50 بنسبة 15–30% (Wccftech). ونُسب ذلك إلى نقص الذاكرة والطلب على الذكاء الاصطناعي</td>
+</tr>
+<tr>
+<td>نقص في الذاكرة أيضًا</td>
+<td>توالت تقارير بأن تحوّل الإنتاج إلى ذاكرة النطاق الترددي العالي (HBM) للذكاء الاصطناعي رفع أسعار ذاكرة البطاقات العادية أيضًا</td>
+</tr>
+</tbody>
+</table>
+<p>كلما تحسّن الذكاء الاصطناعي، احتاج تحويل نتائجه إلى ملفات فيديو حقيقية إلى حوسبة مادية أكثر. «نقص القدرة الحاسوبية» الذي لم أسمع عنه إلا في قصص مراكز البيانات، شعرت به مباشرة عبر بطاقة رسوميات واحدة.</p>
+<h2>هل الكهرباء هي التالية؟</h2>
+<p>إذا انكسر عنق زجاجة الـ GPU أيضًا، فقد تكون الكهرباء هي التالية.</p>
+<p><img alt="توقعات IEA: كهرباء مراكز البيانات من 485 تيراواط ساعة إلى 950" src="/images/20261207-gpu-bottleneck/06-데이터센터전력.webp" /></p>
+<p>تتوقع وكالة الطاقة الدولية (IEA) أن يتضاعف تقريبًا استهلاك مراكز البيانات العالمية للكهرباء، من 485 تيراواط ساعة في 2025 إلى نحو 950 تيراواط ساعة في 2030. أي نحو 3% من الطلب العالمي على الكهرباء في 2030. صنعت الرسم بنفسي من أرقام IEA.</p>
+<p>لكن على المستوى الشخصي، لا تبدو الكهرباء عنق زجاجة بعد. إضافة حاسوب محمول لن تُنفد كهرباء البيت. في الوقت الحالي، عنق الزجاجة عندي ليس فاتورة الكهرباء بل سعر بطاقات الرسوميات.</p>
+<p>هذا هو الحال الآن. خرجت من عنق زجاجة الحكم، فوقعت في <strong>مستنقع بطاقات الرسوميات</strong>.</p>
+<h2>المصادر</h2>
+<table>
+<thead>
+<tr>
+<th>الموضوع</th>
+<th>الرابط</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>تقرير خفض إمدادات بطاقات الألعاب</td>
+<td><a href="https://www.androidheadlines.com/2026/11/nvidia-cuts-rtx-50-series-gpu-supply.html">Android Headlines</a></td>
+</tr>
+<tr>
+<td>تقرير خطة رفع أسعار MSI</td>
+<td><a href="https://wccftech.com/msi-calls-2026-the-most-difficult-year-as-it-faces-severe-memory-and-gpu-shortages/">Wccftech</a></td>
+</tr>
+<tr>
+<td>توقعات كهرباء مراكز البيانات</td>
+<td><a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA, Key Questions on Energy and AI</a></td>
+</tr>
+</tbody>
+</table></div></article><nav class="pager"><a href="/ar/posts/escalator-ai/"><span>المقال السابق</span>حين تصبح رموز الذكاء الاصطناعي أرخص من البشر: عاملة نظافة على سلّم المترو صباحًا</a><span></span></nav>
+</main>
+<footer class="site">
+  <div class="wrap"><nav class="langs"><a href="/en/" lang="en">English</a> · <a href="/id/" lang="id">Bahasa Indonesia</a> · <a href="/hi/" lang="hi">हिन्दी</a> · <a href="/ar/" lang="ar" class=on>العربية</a> · <a href="/th/" lang="th">ไทย</a></nav><p>© 2026 Kelvin</p>
+  <p class="about">Kelvin، صانع محتوى من كوريا. · <a href="https://kelvin-kangpd.github.io" lang="ko">강PD 로그</a></p></div>
+</footer>
+</body>
+</html>
